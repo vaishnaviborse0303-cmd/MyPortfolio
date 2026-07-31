@@ -211,3 +211,58 @@ a.contact-item {
   color: inherit;
   cursor: pointer;
 }
+/* TABLET */
+@media (max-width: 768px) {
+  .nav-links { gap: 18px; font-size: 14px; }
+  .headline { font-size: 30px; }
+  .section { padding: 50px 24px; }
+  .section h2 { font-size: 26px; }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 13px;
+  }
+  .hero {
+    padding: 16px 20px 30px;
+    min-height: auto;
+  }
+  .headline { font-size: 26px; }
+  .testimonial, .stat {
+    position: static;
+    max-width: 100%;
+    text-align: center;
+    margin: 14px auto;
+  }
+  .glow-ring { width: 220px; height: 220px; }
+  .portrait { max-height: 260px; }
+
+  .skills-grid, .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .skill-card, .education-card { padding: 16px; }
+
+  .contact-card { padding: 24px; max-width: 100%; }
+  .contact-item { padding: 12px; gap: 10px; }
+  .contact-icon { font-size: 20px; }
+
+  .footer { padding: 24px 16px; }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+  .headline { font-size: 22px; }
+  .logo, .footer-logo { font-size: 18px; }
+  .nav-links a { font-size: 12px; }
+  .glow-ring { width: 180px; height: 180px; }
+  .portrait { max-height: 220px; }
+}
